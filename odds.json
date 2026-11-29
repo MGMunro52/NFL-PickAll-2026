@@ -32,9 +32,9 @@
     },
     "Cincinnati Bengals @ Cleveland Browns": {
       "away": -5,
-      "bookmakers": 6,
+      "bookmakers": 7,
       "home": 5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (7 books)"
     },
     "Dallas Cowboys @ Seattle Seahawks": {
       "away": 6,
@@ -44,9 +44,9 @@
     },
     "Detroit Lions @ Atlanta Falcons": {
       "away": -3.5,
-      "bookmakers": 6,
+      "bookmakers": 7,
       "home": 3.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (7 books)"
     },
     "Green Bay Packers @ New Orleans Saints": {
       "away": -5.5,
@@ -68,9 +68,9 @@
     },
     "Las Vegas Raiders @ Cleveland Browns": {
       "away": 6,
-      "bookmakers": 8,
+      "bookmakers": 9,
       "home": -6,
-      "source": "Consensus (8 books)"
+      "source": "Consensus (9 books)"
     },
     "Los Angeles Chargers @ Tampa Bay Buccaneers": {
       "away": 5.5,
@@ -91,15 +91,15 @@
       "source": "Consensus (9 books)"
     },
     "New York Giants @ Indianapolis Colts": {
-      "away": -5.5,
+      "away": -5,
       "bookmakers": 9,
-      "home": 5.5,
+      "home": 5,
       "source": "Consensus (9 books)"
     },
     "New York Jets @ Miami Dolphins": {
-      "away": -5.5,
+      "away": -6,
       "bookmakers": 9,
-      "home": 5.5,
+      "home": 6,
       "source": "Consensus (9 books)"
     },
     "Philadelphia Eagles @ Arizona Cardinals": {
@@ -133,5 +133,5 @@
       "source": "Consensus (7 books)"
     }
   },
-  "updated": "2026-11-28T23:40:20.263235+00:00"
+  "updated": "2026-11-29T07:27:30.553900+00:00"
 }
