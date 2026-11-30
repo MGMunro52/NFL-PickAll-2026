@@ -2,15 +2,15 @@
   "games": {
     "Buffalo Bills @ New England Patriots": {
       "away": -10.5,
-      "bookmakers": 6,
+      "bookmakers": 9,
       "home": 10.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (9 books)"
     },
     "Carolina Panthers @ Minnesota Vikings": {
-      "away": 5.25,
-      "bookmakers": 4,
-      "home": -5.25,
-      "source": "Consensus (4 books)"
+      "away": 5.5,
+      "bookmakers": 5,
+      "home": -5.5,
+      "source": "Consensus (5 books)"
     },
     "Carolina Panthers @ Tampa Bay Buccaneers": {
       "away": 3,
@@ -19,51 +19,45 @@
       "source": "Consensus (9 books)"
     },
     "Cincinnati Bengals @ Cleveland Browns": {
-      "away": -5.75,
-      "bookmakers": 4,
-      "home": 5.75,
-      "source": "Consensus (4 books)"
+      "away": -8.5,
+      "bookmakers": 3,
+      "home": 8.5,
+      "source": "Consensus (3 books)"
     },
     "Dallas Cowboys @ Seattle Seahawks": {
       "away": 6.5,
-      "bookmakers": 4,
+      "bookmakers": 8,
       "home": -6.5,
-      "source": "Consensus (4 books)"
+      "source": "Consensus (8 books)"
     },
     "Detroit Lions @ Atlanta Falcons": {
-      "away": -4,
-      "bookmakers": 6,
-      "home": 4,
-      "source": "Consensus (6 books)"
+      "away": -4.5,
+      "bookmakers": 8,
+      "home": 4.5,
+      "source": "Consensus (8 books)"
     },
     "Green Bay Packers @ New Orleans Saints": {
-      "away": -6.25,
-      "bookmakers": 6,
-      "home": 6.25,
-      "source": "Consensus (6 books)"
+      "away": -6.5,
+      "bookmakers": 9,
+      "home": 6.5,
+      "source": "Consensus (9 books)"
     },
     "Houston Texans @ Pittsburgh Steelers": {
       "away": -3,
-      "bookmakers": 6,
+      "bookmakers": 8,
       "home": 3,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (8 books)"
     },
     "Jacksonville Jaguars @ Chicago Bears": {
       "away": 3.5,
-      "bookmakers": 6,
+      "bookmakers": 8,
       "home": -3.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (8 books)"
     },
     "Kansas City Chiefs @ Los Angeles Rams": {
       "away": -1.5,
-      "bookmakers": 7,
-      "home": 1.5,
-      "source": "Consensus (7 books)"
-    },
-    "Las Vegas Raiders @ Cleveland Browns": {
-      "away": 6,
       "bookmakers": 9,
-      "home": -6,
+      "home": 1.5,
       "source": "Consensus (9 books)"
     },
     "Los Angeles Chargers @ Tampa Bay Buccaneers": {
@@ -73,47 +67,29 @@
       "source": "Consensus (4 books)"
     },
     "Miami Dolphins @ Denver Broncos": {
-      "away": 15,
-      "bookmakers": 6,
-      "home": -15,
-      "source": "Consensus (6 books)"
-    },
-    "New England Patriots @ Los Angeles Chargers": {
-      "away": -24.5,
-      "bookmakers": 3,
-      "home": 24.5,
-      "source": "Consensus (3 books)"
+      "away": 15.5,
+      "bookmakers": 9,
+      "home": -15.5,
+      "source": "Consensus (9 books)"
     },
     "Philadelphia Eagles @ Arizona Cardinals": {
       "away": -3.5,
-      "bookmakers": 4,
+      "bookmakers": 9,
       "home": 3.5,
-      "source": "Consensus (4 books)"
+      "source": "Consensus (9 books)"
     },
     "San Francisco 49ers @ New York Giants": {
       "away": -5.5,
-      "bookmakers": 4,
+      "bookmakers": 6,
       "home": 5.5,
-      "source": "Consensus (4 books)"
-    },
-    "Seattle Seahawks @ San Francisco 49ers": {
-      "away": 3.5,
-      "bookmakers": 5,
-      "home": -3.5,
-      "source": "Consensus (5 books)"
-    },
-    "Washington Commanders @ Arizona Cardinals": {
-      "away": -13.5,
-      "bookmakers": 5,
-      "home": 13.5,
-      "source": "Consensus (5 books)"
+      "source": "Consensus (6 books)"
     },
     "Washington Commanders @ Tennessee Titans": {
       "away": -5.5,
-      "bookmakers": 4,
+      "bookmakers": 9,
       "home": 5.5,
-      "source": "Consensus (4 books)"
+      "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-11-30T00:14:54.941811+00:00"
+  "updated": "2026-11-30T08:32:29.726349+00:00"
 }
