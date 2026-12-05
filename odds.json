@@ -1,9 +1,9 @@
 {
   "games": {
     "Atlanta Falcons @ Cleveland Browns": {
-      "away": 1.75,
+      "away": 2,
       "bookmakers": 6,
-      "home": -1.75,
+      "home": -2,
       "source": "Consensus (6 books)"
     },
     "Buffalo Bills @ Green Bay Packers": {
@@ -37,9 +37,9 @@
       "source": "Consensus (9 books)"
     },
     "Dallas Cowboys @ Seattle Seahawks": {
-      "away": 6.5,
+      "away": 7,
       "bookmakers": 9,
-      "home": -6.5,
+      "home": -7,
       "source": "Consensus (9 books)"
     },
     "Denver Broncos @ New York Jets": {
@@ -91,9 +91,9 @@
       "source": "Consensus (6 books)"
     },
     "Los Angeles Chargers @ Las Vegas Raiders": {
-      "away": 3.5,
+      "away": 4,
       "bookmakers": 6,
-      "home": -3.5,
+      "home": -4,
       "source": "Consensus (6 books)"
     },
     "Los Angeles Chargers @ Tampa Bay Buccaneers": {
@@ -139,10 +139,10 @@
       "source": "Consensus (6 books)"
     },
     "San Francisco 49ers @ New York Giants": {
-      "away": -6.5,
-      "bookmakers": 8,
-      "home": 6.5,
-      "source": "Consensus (8 books)"
+      "away": -7,
+      "bookmakers": 9,
+      "home": 7,
+      "source": "Consensus (9 books)"
     },
     "Tampa Bay Buccaneers @ Baltimore Ravens": {
       "away": 2.25,
@@ -163,5 +163,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-05T11:57:11.477550+00:00"
+  "updated": "2026-12-05T20:29:17.180900+00:00"
 }
