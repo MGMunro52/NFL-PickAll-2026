@@ -140,9 +140,9 @@
     },
     "San Francisco 49ers @ New York Giants": {
       "away": -6.5,
-      "bookmakers": 5,
+      "bookmakers": 8,
       "home": 6.5,
-      "source": "Consensus (5 books)"
+      "source": "Consensus (8 books)"
     },
     "Tampa Bay Buccaneers @ Baltimore Ravens": {
       "away": 2.25,
@@ -163,5 +163,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-05T02:54:25.955859+00:00"
+  "updated": "2026-12-05T11:57:11.477550+00:00"
 }
