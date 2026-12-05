@@ -127,9 +127,9 @@
       "source": "Consensus (6 books)"
     },
     "Philadelphia Eagles @ Arizona Cardinals": {
-      "away": -4.5,
+      "away": -4,
       "bookmakers": 9,
-      "home": 4.5,
+      "home": 4,
       "source": "Consensus (9 books)"
     },
     "Pittsburgh Steelers @ Jacksonville Jaguars": {
@@ -139,10 +139,10 @@
       "source": "Consensus (6 books)"
     },
     "San Francisco 49ers @ New York Giants": {
-      "away": -7,
-      "bookmakers": 9,
-      "home": 7,
-      "source": "Consensus (9 books)"
+      "away": -6.5,
+      "bookmakers": 5,
+      "home": 6.5,
+      "source": "Consensus (5 books)"
     },
     "Tampa Bay Buccaneers @ Baltimore Ravens": {
       "away": 2.25,
@@ -163,5 +163,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-04T20:50:28.033195+00:00"
+  "updated": "2026-12-05T02:54:25.955859+00:00"
 }
