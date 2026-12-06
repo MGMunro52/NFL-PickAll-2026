@@ -109,9 +109,9 @@
       "source": "Consensus (9 books)"
     },
     "Minnesota Vikings @ New England Patriots": {
-      "away": -5.75,
+      "away": -6.25,
       "bookmakers": 6,
-      "home": 5.75,
+      "home": 6.25,
       "source": "Consensus (6 books)"
     },
     "New Orleans Saints @ Carolina Panthers": {
@@ -139,9 +139,9 @@
       "source": "Consensus (6 books)"
     },
     "San Francisco 49ers @ New York Giants": {
-      "away": -7,
+      "away": -7.5,
       "bookmakers": 9,
-      "home": 7,
+      "home": 7.5,
       "source": "Consensus (9 books)"
     },
     "Tampa Bay Buccaneers @ Baltimore Ravens": {
@@ -163,5 +163,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-05T20:29:17.180900+00:00"
+  "updated": "2026-12-06T02:20:33.264493+00:00"
 }
