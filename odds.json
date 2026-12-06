@@ -61,15 +61,15 @@
       "source": "Consensus (9 books)"
     },
     "Houston Texans @ Pittsburgh Steelers": {
-      "away": -2,
+      "away": -2.5,
       "bookmakers": 9,
-      "home": 2,
+      "home": 2.5,
       "source": "Consensus (9 books)"
     },
     "Houston Texans @ Washington Commanders": {
-      "away": -2,
+      "away": -2.5,
       "bookmakers": 6,
-      "home": 2,
+      "home": 2.5,
       "source": "Consensus (6 books)"
     },
     "Indianapolis Colts @ Philadelphia Eagles": {
@@ -163,5 +163,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-06T02:20:33.264493+00:00"
+  "updated": "2026-12-06T11:54:26.186486+00:00"
 }
