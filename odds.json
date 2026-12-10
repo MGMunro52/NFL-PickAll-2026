@@ -145,9 +145,9 @@
       "source": "Consensus (6 books)"
     },
     "New York Giants @ Seattle Seahawks": {
-      "away": 7,
+      "away": 7.5,
       "bookmakers": 9,
-      "home": -7,
+      "home": -7.5,
       "source": "Consensus (9 books)"
     },
     "New York Jets @ Arizona Cardinals": {
@@ -187,5 +187,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-09T20:58:02.741506+00:00"
+  "updated": "2026-12-10T09:37:02.729924+00:00"
 }
