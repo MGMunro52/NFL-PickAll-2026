@@ -26,14 +26,14 @@
     },
     "Chicago Bears @ Buffalo Bills": {
       "away": 2,
-      "bookmakers": 6,
+      "bookmakers": 7,
       "home": -2,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (7 books)"
     },
     "Chicago Bears @ Miami Dolphins": {
-      "away": -15.5,
+      "away": -16.5,
       "bookmakers": 9,
-      "home": 15.5,
+      "home": 16.5,
       "source": "Consensus (9 books)"
     },
     "Cincinnati Bengals @ Carolina Panthers": {
@@ -61,15 +61,15 @@
       "source": "Consensus (6 books)"
     },
     "Denver Broncos @ New York Jets": {
-      "away": -2.5,
+      "away": -3,
       "bookmakers": 9,
-      "home": 2.5,
+      "home": 3,
       "source": "Consensus (9 books)"
     },
     "Detroit Lions @ Minnesota Vikings": {
-      "away": 2.5,
+      "away": 2.75,
       "bookmakers": 6,
-      "home": -2.5,
+      "home": -2.75,
       "source": "Consensus (6 books)"
     },
     "Houston Texans @ Washington Commanders": {
@@ -109,9 +109,9 @@
       "source": "Consensus (9 books)"
     },
     "Los Angeles Rams @ San Francisco 49ers": {
-      "away": 6,
+      "away": 5.5,
       "bookmakers": 9,
-      "home": -6,
+      "home": -5.5,
       "source": "Consensus (9 books)"
     },
     "Miami Dolphins @ Green Bay Packers": {
@@ -139,9 +139,9 @@
       "source": "Consensus (6 books)"
     },
     "New York Giants @ Seattle Seahawks": {
-      "away": 9,
+      "away": 9.5,
       "bookmakers": 9,
-      "home": -9,
+      "home": -9.5,
       "source": "Consensus (9 books)"
     },
     "New York Jets @ Arizona Cardinals": {
@@ -164,9 +164,9 @@
     },
     "Seattle Seahawks @ Philadelphia Eagles": {
       "away": -7.5,
-      "bookmakers": 6,
+      "bookmakers": 7,
       "home": 7.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (7 books)"
     },
     "Tampa Bay Buccaneers @ Baltimore Ravens": {
       "away": 2.5,
@@ -175,11 +175,11 @@
       "source": "Consensus (9 books)"
     },
     "Tennessee Titans @ Detroit Lions": {
-      "away": 10,
+      "away": 9.5,
       "bookmakers": 9,
-      "home": -10,
+      "home": -9.5,
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-12T14:47:43.200592+00:00"
+  "updated": "2026-12-13T05:57:42.095531+00:00"
 }
