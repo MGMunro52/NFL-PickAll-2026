@@ -44,9 +44,9 @@
     },
     "Cincinnati Bengals @ Indianapolis Colts": {
       "away": -7.5,
-      "bookmakers": 6,
+      "bookmakers": 7,
       "home": 7.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (7 books)"
     },
     "Cleveland Browns @ Baltimore Ravens": {
       "away": 2.5,
@@ -115,9 +115,9 @@
       "source": "Consensus (3 books)"
     },
     "Los Angeles Rams @ Seattle Seahawks": {
-      "away": 5.25,
+      "away": 5.5,
       "bookmakers": 8,
-      "home": -5.25,
+      "home": -5.5,
       "source": "Consensus (8 books)"
     },
     "Miami Dolphins @ Green Bay Packers": {
@@ -156,6 +156,12 @@
       "home": 5.5,
       "source": "Consensus (9 books)"
     },
+    "San Francisco 49ers @ Kansas City Chiefs": {
+      "away": -2.5,
+      "bookmakers": 3,
+      "home": 2.5,
+      "source": "Consensus (3 books)"
+    },
     "Seattle Seahawks @ Philadelphia Eagles": {
       "away": -11.5,
       "bookmakers": 9,
@@ -181,5 +187,5 @@
       "source": "Consensus (6 books)"
     }
   },
-  "updated": "2026-12-18T17:42:51.720271+00:00"
+  "updated": "2026-12-18T21:58:49.509901+00:00"
 }
