@@ -110,9 +110,9 @@
     },
     "Los Angeles Chargers @ Miami Dolphins": {
       "away": -3.5,
-      "bookmakers": 6,
+      "bookmakers": 2,
       "home": 3.5,
-      "source": "Consensus (6 books)"
+      "source": "Consensus (2 books)"
     },
     "Los Angeles Rams @ Seattle Seahawks": {
       "away": 5,
@@ -156,18 +156,6 @@
       "home": 5.5,
       "source": "Consensus (9 books)"
     },
-    "San Francisco 49ers @ Kansas City Chiefs": {
-      "away": -2.5,
-      "bookmakers": 6,
-      "home": 2.5,
-      "source": "Consensus (6 books)"
-    },
-    "San Francisco 49ers @ Los Angeles Chargers": {
-      "away": -9.5,
-      "bookmakers": 9,
-      "home": 9.5,
-      "source": "Consensus (9 books)"
-    },
     "Seattle Seahawks @ Philadelphia Eagles": {
       "away": -11.5,
       "bookmakers": 9,
@@ -193,5 +181,5 @@
       "source": "Consensus (6 books)"
     }
   },
-  "updated": "2026-12-18T00:34:30.820661+00:00"
+  "updated": "2026-12-18T09:35:51.292809+00:00"
 }
