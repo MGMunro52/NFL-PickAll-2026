@@ -103,21 +103,21 @@
       "source": "Consensus (6 books)"
     },
     "Jacksonville Jaguars @ Houston Texans": {
-      "away": 3,
+      "away": 4,
       "bookmakers": 9,
-      "home": -3,
+      "home": -4,
       "source": "Consensus (9 books)"
     },
     "Los Angeles Chargers @ Miami Dolphins": {
       "away": -3.5,
-      "bookmakers": 2,
+      "bookmakers": 3,
       "home": 3.5,
-      "source": "Consensus (2 books)"
+      "source": "Consensus (3 books)"
     },
     "Los Angeles Rams @ Seattle Seahawks": {
-      "away": 5,
+      "away": 5.25,
       "bookmakers": 8,
-      "home": -5,
+      "home": -5.25,
       "source": "Consensus (8 books)"
     },
     "Miami Dolphins @ Green Bay Packers": {
@@ -181,5 +181,5 @@
       "source": "Consensus (6 books)"
     }
   },
-  "updated": "2026-12-18T09:35:51.292809+00:00"
+  "updated": "2026-12-18T17:42:51.720271+00:00"
 }
