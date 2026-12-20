@@ -18,6 +18,12 @@
       "home": -2.5,
       "source": "Consensus (9 books)"
     },
+    "Buffalo Bills @ Denver Broncos": {
+      "away": -3,
+      "bookmakers": 3,
+      "home": 3,
+      "source": "Consensus (3 books)"
+    },
     "Carolina Panthers @ Pittsburgh Steelers": {
       "away": 1.5,
       "bookmakers": 7,
@@ -66,11 +72,17 @@
       "home": -4.5,
       "source": "Consensus (9 books)"
     },
+    "Green Bay Packers @ Chicago Bears": {
+      "away": 4.5,
+      "bookmakers": 3,
+      "home": -4.5,
+      "source": "Consensus (3 books)"
+    },
     "Houston Texans @ Philadelphia Eagles": {
       "away": -8,
-      "bookmakers": 2,
+      "bookmakers": 3,
       "home": 8,
-      "source": "Consensus (2 books)"
+      "source": "Consensus (3 books)"
     },
     "Indianapolis Colts @ Tennessee Titans": {
       "away": -1,
@@ -163,5 +175,5 @@
       "source": "Consensus (7 books)"
     }
   },
-  "updated": "2026-12-20T05:00:10.363430+00:00"
+  "updated": "2026-12-20T12:16:03.716663+00:00"
 }
