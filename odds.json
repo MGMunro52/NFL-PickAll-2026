@@ -1,9 +1,9 @@
 {
   "games": {
     "Arizona Cardinals @ New Orleans Saints": {
-      "away": 6,
+      "away": 6.5,
       "bookmakers": 9,
-      "home": -6,
+      "home": -6.5,
       "source": "Consensus (9 books)"
     },
     "Baltimore Ravens @ Cincinnati Bengals": {
@@ -193,5 +193,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-23T01:23:54.777770+00:00"
+  "updated": "2026-12-23T09:59:06.286079+00:00"
 }
