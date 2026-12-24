@@ -31,9 +31,9 @@
       "source": "Consensus (9 books)"
     },
     "Cincinnati Bengals @ Indianapolis Colts": {
-      "away": -7,
+      "away": -7.5,
       "bookmakers": 9,
-      "home": 7,
+      "home": 7.5,
       "source": "Consensus (9 books)"
     },
     "Cleveland Browns @ Baltimore Ravens": {
@@ -109,9 +109,9 @@
       "source": "Consensus (9 books)"
     },
     "Los Angeles Rams @ Tampa Bay Buccaneers": {
-      "away": -4.5,
+      "away": -4.25,
       "bookmakers": 6,
-      "home": 4.5,
+      "home": 4.25,
       "source": "Consensus (6 books)"
     },
     "Minnesota Vikings @ New York Jets": {
@@ -193,5 +193,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-24T01:29:01.315090+00:00"
+  "updated": "2026-12-24T10:23:02.514321+00:00"
 }
