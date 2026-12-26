@@ -12,6 +12,12 @@
       "home": -7,
       "source": "Consensus (7 books)"
     },
+    "Buffalo Bills @ Miami Dolphins": {
+      "away": -15.5,
+      "bookmakers": 4,
+      "home": 15.5,
+      "source": "Consensus (4 books)"
+    },
     "Carolina Panthers @ Pittsburgh Steelers": {
       "away": -3,
       "bookmakers": 9,
@@ -19,9 +25,9 @@
       "source": "Consensus (9 books)"
     },
     "Cincinnati Bengals @ Indianapolis Colts": {
-      "away": -8.5,
+      "away": -9,
       "bookmakers": 9,
-      "home": 8.5,
+      "home": 9,
       "source": "Consensus (9 books)"
     },
     "Cleveland Browns @ Baltimore Ravens": {
@@ -29,6 +35,24 @@
       "bookmakers": 9,
       "home": -3,
       "source": "Consensus (9 books)"
+    },
+    "Denver Broncos @ New England Patriots": {
+      "away": -3,
+      "bookmakers": 4,
+      "home": 3,
+      "source": "Consensus (4 books)"
+    },
+    "Detroit Lions @ Chicago Bears": {
+      "away": 3.5,
+      "bookmakers": 4,
+      "home": -3.5,
+      "source": "Consensus (4 books)"
+    },
+    "Houston Texans @ Green Bay Packers": {
+      "away": 4.5,
+      "bookmakers": 5,
+      "home": -4.5,
+      "source": "Consensus (5 books)"
     },
     "Indianapolis Colts @ Cleveland Browns": {
       "away": 5.5,
@@ -60,17 +84,11 @@
       "home": 4,
       "source": "Consensus (9 books)"
     },
-    "Los Angeles Rams @ Seattle Seahawks": {
-      "away": 3.5,
-      "bookmakers": 9,
-      "home": -3.5,
-      "source": "Consensus (9 books)"
-    },
     "Los Angeles Rams @ Tampa Bay Buccaneers": {
-      "away": -4,
-      "bookmakers": 7,
-      "home": 4,
-      "source": "Consensus (7 books)"
+      "away": -3.5,
+      "bookmakers": 2,
+      "home": 3.5,
+      "source": "Consensus (2 books)"
     },
     "Minnesota Vikings @ New York Jets": {
       "away": -3.5,
@@ -122,9 +140,9 @@
     },
     "Seattle Seahawks @ Carolina Panthers": {
       "away": -3.5,
-      "bookmakers": 7,
+      "bookmakers": 3,
       "home": 3.5,
-      "source": "Consensus (7 books)"
+      "source": "Consensus (3 books)"
     },
     "Tampa Bay Buccaneers @ Atlanta Falcons": {
       "away": -3,
@@ -151,5 +169,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-26T01:11:01.474996+00:00"
+  "updated": "2026-12-26T09:58:21.044753+00:00"
 }
