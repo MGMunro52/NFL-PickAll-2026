@@ -67,9 +67,9 @@
       "source": "Consensus (9 books)"
     },
     "New York Giants @ Dallas Cowboys": {
-      "away": 3,
+      "away": 2.5,
       "bookmakers": 9,
-      "home": -3,
+      "home": -2.5,
       "source": "Consensus (9 books)"
     },
     "Philadelphia Eagles @ San Francisco 49ers": {
@@ -97,5 +97,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2026-12-30T23:38:06.932462+00:00"
+  "updated": "2026-12-31T06:20:51.190182+00:00"
 }
