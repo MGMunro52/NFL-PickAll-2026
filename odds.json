@@ -1,9 +1,9 @@
 {
   "games": {
     "Buffalo Bills @ Miami Dolphins": {
-      "away": -16.5,
+      "away": -16,
       "bookmakers": 9,
-      "home": 16.5,
+      "home": 16,
       "source": "Consensus (9 books)"
     },
     "Denver Broncos @ New England Patriots": {
@@ -37,9 +37,9 @@
       "source": "Consensus (9 books)"
     },
     "Las Vegas Raiders @ Arizona Cardinals": {
-      "away": -5,
+      "away": -4.5,
       "bookmakers": 9,
-      "home": 5,
+      "home": 4.5,
       "source": "Consensus (9 books)"
     },
     "Los Angeles Rams @ Tampa Bay Buccaneers": {
@@ -49,9 +49,9 @@
       "source": "Consensus (9 books)"
     },
     "Minnesota Vikings @ New York Jets": {
-      "away": -4,
+      "away": -3.5,
       "bookmakers": 9,
-      "home": 4,
+      "home": 3.5,
       "source": "Consensus (9 books)"
     },
     "New Orleans Saints @ Atlanta Falcons": {
@@ -62,9 +62,9 @@
     },
     "New York Giants @ Dallas Cowboys": {
       "away": 3,
-      "bookmakers": 7,
+      "bookmakers": 9,
       "home": -3,
-      "source": "Consensus (7 books)"
+      "source": "Consensus (9 books)"
     },
     "Philadelphia Eagles @ San Francisco 49ers": {
       "away": 16,
@@ -91,5 +91,5 @@
       "source": "Consensus (9 books)"
     }
   },
-  "updated": "2027-01-01T17:24:39.176153+00:00"
+  "updated": "2027-01-01T23:37:29.264025+00:00"
 }
